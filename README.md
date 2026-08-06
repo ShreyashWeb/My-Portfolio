@@ -34,28 +34,18 @@ Built using **React.js**, **Tailwind CSS**, and **Vite**, the website features f
 
 To run this project locally, follow these steps:
 
-### 1. Clone the repository
-```bash
-git clone https://github.com/ShreyashWeb/My-Portfolio.git
-```
-
-### 2. Navigate to the project directory
-```bash
-cd myportfolio
-```
-
-### 3. Install dependencies
+### 1. Install dependencies
 ```bash
 npm install
 ```
 
-### 4. Run the local development server
+### 2. Run the local development server
 ```bash
 npm run dev
 ```
 Open `http://localhost:5173` in your browser to view the application!
 
-### 5. Build for production
+### 3. Build for production
 ```bash
 npm run build
 ```
