@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+    font-family: "Poppins", sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+@layer utilities {
+    .clip-path-custom {
+        /* Mobile: very subtle slant (1.5% max cut) */
+        clip-path: polygon(0 0, 100% 0, 100% 99.2%, 75% 98.5%, 0 100%);
+        will-change: clip-path;
+        transform: translateZ(0);
+    }
+    /* Desktop (min-width: 768px): normal slant */
+    @media (min-width: 768px) {
+        .clip-path-custom {
+            clip-path: polygon(0 0, 100% 0, 100% 98%, 75% 95%, 0 100%);
+        }
+    }
+
+    .clip-path-custom-2 {
+        /* Mobile: very subtle slant (1.5% max cut) */
+        clip-path: polygon(0 0, 100% 0, 100% 99.2%, 25% 98.5%, 0 100%);
+        will-change: clip-path;
+        transform: translateZ(0);
+    }
+    /* Desktop (min-width: 768px): normal slant */
+    @media (min-width: 768px) {
+        .clip-path-custom-2 {
+            clip-path: polygon(0 0, 100% 0, 100% 98%, 25% 96%, 0 100%);
+        }
+    }
+}   
