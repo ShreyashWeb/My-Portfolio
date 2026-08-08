@@ -41,31 +41,14 @@ const About = () => {
           </p>
 
           {/* Stats Grid */}
-          <div className="grid grid-cols-2 gap-4 max-w-[460px] mx-auto md:mx-0 mb-8 mt-4">
-            {/* Projects Stats Card */}
-            <div className="flex flex-col xs:flex-row items-center text-center xs:text-left space-y-3 xs:space-y-0 xs:space-x-4 bg-[#0F112A]/60 backdrop-blur-md border border-white/10 rounded-2xl p-4 hover:scale-[1.02] hover:-translate-y-1 hover:border-[#8245ec]/50 hover:shadow-[0_0_20px_rgba(130,69,236,0.2)] transition-all duration-300">
-              <div className="w-10 h-10 rounded-xl bg-[#8245ec]/10 flex items-center justify-center border border-[#8245ec]/20 flex-shrink-0">
-                <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-[#8245ec]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-                </svg>
-              </div>
-              <div className="flex flex-col">
-                <div className="text-2xl sm:text-3xl font-extrabold text-white leading-none">6+</div>
-                <span className="text-[10px] sm:text-xs text-gray-400 mt-1.5 uppercase tracking-wider font-semibold whitespace-nowrap">Projects Completed</span>
-              </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-[430px] mx-auto md:mx-0 mb-8 mt-4">
+            <div className="bg-[#11132e]/50 border border-slate-700/40 rounded-2xl p-4 text-center md:text-left hover:border-[#8245ec]/40 hover:shadow-[0_0_15px_rgba(130,69,236,0.15)] transition-all duration-300">
+              <div className="text-3xl font-extrabold text-[#8245ec]">6+</div>
+              <div className="text-[10px] sm:text-xs text-gray-400 mt-1 uppercase tracking-wider font-semibold whitespace-nowrap">Projects Completed</div>
             </div>
-
-            {/* Hackathons Stats Card */}
-            <div className="flex flex-col xs:flex-row items-center text-center xs:text-left space-y-3 xs:space-y-0 xs:space-x-4 bg-[#0F112A]/60 backdrop-blur-md border border-white/10 rounded-2xl p-4 hover:scale-[1.02] hover:-translate-y-1 hover:border-pink-500/50 hover:shadow-[0_0_20px_rgba(236,72,153,0.2)] transition-all duration-300">
-              <div className="w-10 h-10 rounded-xl bg-pink-500/10 flex items-center justify-center border border-pink-500/20 flex-shrink-0">
-                <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-pink-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5a2 2 0 10-2 2h2zm0 13H9m3 0h3M5 9a2 2 0 012-2h1v4H7a2 2 0 01-2-2zm14 0a2 2 0 00-2-2h-1v4h1a2 2 0 002-2z" />
-                </svg>
-              </div>
-              <div className="flex flex-col">
-                <div className="text-2xl sm:text-3xl font-extrabold text-white leading-none">3+</div>
-                <span className="text-[10px] sm:text-xs text-gray-400 mt-1.5 uppercase tracking-wider font-semibold whitespace-nowrap">Hackathons Participated</span>
-              </div>
+            <div className="bg-[#11132e]/50 border border-slate-700/40 rounded-2xl p-4 text-center md:text-left hover:border-pink-500/40 hover:shadow-[0_0_15px_rgba(236,72,153,0.15)] transition-all duration-300">
+              <div className="text-3xl font-extrabold text-pink-500">3+</div>
+              <div className="text-[10px] sm:text-xs text-gray-400 mt-1 uppercase tracking-wider font-semibold whitespace-nowrap">Hackathons Participated</div>
             </div>
           </div>
 
