@@ -25,7 +25,7 @@ const Footer = () => {
 
   return (
     <footer 
-      className='bg-[#030517] text-slate-400 border-t border-slate-800/80 font-sans relative overflow-hidden'
+      className='bg-transparent text-slate-400 border-t border-slate-800/80 font-sans relative overflow-hidden'
       style={{ backgroundImage: 'radial-gradient(circle at top, rgba(130, 69, 236, 0.1) 0%, transparent 60%)' }}
     >
       {/* Upper Footer: Main Grid */}
