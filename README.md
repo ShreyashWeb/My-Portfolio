@@ -8,13 +8,17 @@ Built using **React.js**, **Tailwind CSS**, and **Vite**, the website features f
 
 ## ✨ Key Features
 
+- 🛡️ **Cyberpunk HUD Preloader**: An immersive spaceship HUD landing interface featuring retro scanlines, secure tunnel status overlays, floating gradient particles, and terminal module load logs.
 - 👤 **Dynamic Hero Section**: Parallax avatar tilt, modern typography, and a dynamic typing effect listing key roles.
+- 🌌 **Interactive Starfield Canvas**: A custom HTML5 background canvas rendering slowly drifting purple embers that react to mouse pointer displacement forces.
 - ⚡ **Interactive Skills Categories**: Interactive card groups classifying Frontend, Backend, Programming Languages, and Development Tools.
 - ⏳ **Experience Timeline**: A vertical interactive timeline showcasing roles as a Campus Advocate, Google Student Ambassador, and Software Engineering Internships.
-- 🎓 **Education Section**: Alternating timeline card layout showing academic details, CGPA grades, and school achievements.
+- 🎓 **Education Section**: Alternating timeline card layout showing academic details, CGPA grades, and school achievements. Swapped to prioritize qualification degree first.
 - 💻 **Projects Grid**: High-fidelity showcases for full-stack apps, NPM packages, extensions, and digital agency works with live demo and source code links.
-- ✉️ **Contact Form**: Responsive contact module featuring form validation and interactive state animations (Submitting, Sent Success screens).
+- ✉️ **Contact Form**: Responsive contact module featuring FormSubmit.co API integration and interactive state animations (Submitting, Sent Success screens).
 - 🌟 **Premium Footer**: Glowing radial top border, multi-column navigation menu, quick contact list, and an active *"Available for hire"* pulsing status indicator.
+- 📈 **Scroll Progress Indicator**: A glowing top progress bar tracking scroll percentages in real-time.
+- 🔺 **Back to Top Button**: A floating glassmorphic button fading in past the hero section with smooth scroll-up handlers.
 
 ---
 
@@ -54,7 +58,7 @@ npm run build
 
 ## 📬 Contact Me
 
-- **Email**: [shreyashtekriwa1586@gmail.com](mailto:shreyashtekriwa1586@gmail.com)
+- **Email**: [shreyashtekriwal1586@gmail.com](mailto:shreyashtekriwal1586@gmail.com)
 - **LinkedIn**: [Shreyash Tekriwal](https://www.linkedin.com/in/shreyash-tekriwal-269089328/)
 - **GitHub**: [@ShreyashWeb](https://github.com/ShreyashWeb)
 
