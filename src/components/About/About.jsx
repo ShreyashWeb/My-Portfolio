@@ -44,11 +44,11 @@ const About = () => {
           <div className="grid grid-cols-2 gap-4 max-w-sm mx-auto md:mx-0 mb-8 mt-4">
             <div className="bg-[#11132e]/50 border border-slate-700/40 rounded-2xl p-4 text-center md:text-left hover:border-[#8245ec]/40 hover:shadow-[0_0_15px_rgba(130,69,236,0.15)] transition-all duration-300">
               <div className="text-3xl font-extrabold text-[#8245ec]">6+</div>
-              <div className="text-xs text-gray-400 mt-1 uppercase tracking-wider font-semibold">Projects Completed</div>
+              <div className="text-[10px] sm:text-xs text-gray-400 mt-1 uppercase tracking-wider font-semibold whitespace-nowrap">Projects Completed</div>
             </div>
             <div className="bg-[#11132e]/50 border border-slate-700/40 rounded-2xl p-4 text-center md:text-left hover:border-pink-500/40 hover:shadow-[0_0_15px_rgba(236,72,153,0.15)] transition-all duration-300">
               <div className="text-3xl font-extrabold text-pink-500">3+</div>
-              <div className="text-xs text-gray-400 mt-1 uppercase tracking-wider font-semibold">Hackathons Participated</div>
+              <div className="text-[10px] sm:text-xs text-gray-400 mt-1 uppercase tracking-wider font-semibold whitespace-nowrap">Hackathons Participated</div>
             </div>
           </div>
 
