@@ -22,14 +22,14 @@ const Education = () => {
 
         {/* Education Entries */}
         {education.map((edu, index) => (
-          <div key={edu.id} className={`flex flex-col sm:flex-row items-center mb-16 relative ${index % 2 === 0 ? 'sm:flex-row-reverse' : ''}`}>
+          <div key={edu.id} className={`flex flex-col sm:flex-row items-center mb-16 relative ${index % 2 === 1 ? 'sm:flex-row-reverse' : ''}`}>
             {/* Timeline Circle */}
             <div className='absolute sm:left-1/2 left-4 transform -translate-x-1/2 bg-white border-4 border-[#8245ec] w-12 h-12 sm:w-16 sm:h-16 rounded-full flex items-center justify-center z-20 shadow-[0_0_15px_rgba(130,69,236,0.3)] p-1 sm:p-2'>
               <img src={edu.img} alt={edu.school} className='w-full h-full object-contain' />
             </div>
 
             {/* Education Card */}
-            <div className={`w-full sm:w-[45%] pl-16 ${index % 2 === 0 ? 'sm:pl-8 sm:pr-0' : 'sm:pr-8 sm:pl-0'} transform transition-transform duration-300 hover:scale-105`}>
+            <div className={`w-full sm:w-[45%] pl-16 ${index % 2 === 1 ? 'sm:pl-8 sm:pr-0' : 'sm:pr-8 sm:pl-0'} transform transition-transform duration-300 hover:scale-105`}>
               <div className='bg-[#0F112A]/85 backdrop-blur-md p-6 rounded-2xl border border-[#2a2b5c]/60 shadow-[0_0_20px_1px_rgba(130,69,236,0.15)] hover:border-[#8245ec]/40 transition-all duration-300'>
                 {/* Flex container for school logo, degree, school, and date */}
                 <div className='flex items-center space-x-4 mb-4'>
