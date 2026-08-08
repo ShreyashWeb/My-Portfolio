@@ -40,8 +40,8 @@ const Education = () => {
                   {/* School Name, Degree, and Date */}
                   <div className='flex flex-col justify-between'>
                     <div>
-                      <h3 className='text-lg sm:text-xl font-bold text-white leading-tight'>{edu.school}</h3>
-                      <h4 className='text-sm text-gray-300 mt-0.5'>{edu.degree}</h4>
+                      <h3 className='text-lg sm:text-xl font-bold text-white leading-tight'>{edu.degree}</h3>
+                      <h4 className='text-sm text-gray-300 mt-0.5'>{edu.school}</h4>
                     </div>
                     <p className='text-xs text-gray-500 mt-1'>{edu.date}</p>
                   </div>  
