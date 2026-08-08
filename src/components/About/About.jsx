@@ -37,8 +37,21 @@ const About = () => {
             <Cursor cursorColor='#8245ec' cursorStyle='|' />
           </h3>
           {/* About me paragraph */}
-          <p className='text-base sm:text-lg md:text-lg text-gray-400 leading-relaxed mb-10 mt-8'>I'm a passionate Full Stack Developer and Student Programmer with hands-on experience building modern web applications using the MERN stack. I enjoy designing and developing responsive, user-friendly applications while continuously learning new technologies and industry best practices. I'm enthusiastic about AI and enjoy solving real-world problems by building efficient, scalable, and impactful software solutions.
+          <p className='text-base sm:text-lg md:text-lg text-gray-400 leading-relaxed mb-6 mt-8'>I'm a passionate Full Stack Developer and Student Programmer with hands-on experience building modern web applications using the MERN stack. I enjoy designing and developing responsive, user-friendly applications while continuously learning new technologies and industry best practices. I'm enthusiastic about AI and enjoy solving real-world problems by building efficient, scalable, and impactful software solutions.
           </p>
+
+          {/* Stats Grid */}
+          <div className="grid grid-cols-2 gap-4 max-w-sm mx-auto md:mx-0 mb-8 mt-4">
+            <div className="bg-[#11132e]/50 border border-slate-700/40 rounded-2xl p-4 text-center md:text-left hover:border-[#8245ec]/40 hover:shadow-[0_0_15px_rgba(130,69,236,0.15)] transition-all duration-300">
+              <div className="text-3xl font-extrabold text-[#8245ec]">6+</div>
+              <div className="text-xs text-gray-400 mt-1 uppercase tracking-wider font-semibold">Projects Completed</div>
+            </div>
+            <div className="bg-[#11132e]/50 border border-slate-700/40 rounded-2xl p-4 text-center md:text-left hover:border-pink-500/40 hover:shadow-[0_0_15px_rgba(236,72,153,0.15)] transition-all duration-300">
+              <div className="text-3xl font-extrabold text-pink-500">3+</div>
+              <div className="text-xs text-gray-400 mt-1 uppercase tracking-wider font-semibold">Hackathons Joined</div>
+            </div>
+          </div>
+
           {/* Resume Button */}
           <a href={resumePdf} target='_blank' rel='noopener noreferrer' className='inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105' style={{
             background: 'linear-gradient(90deg, #8245ec, #a855f7)',
