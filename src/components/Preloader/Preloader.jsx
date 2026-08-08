@@ -218,28 +218,28 @@ const Preloader = ({ onComplete }) => {
 
       {/* HUD Edge Brackets and Information Overlays */}
       {/* Top-Left */}
-      <div className="absolute top-8 left-8 text-slate-500 font-mono text-[9px] flex flex-col gap-1 pt-3 pl-3 pointer-events-none z-20 select-none">
+      <div className="hidden sm:flex absolute top-8 left-8 text-slate-500 font-mono text-[9px] flex-col gap-1 pt-3 pl-3 pointer-events-none z-20 select-none">
         <div className="absolute top-0 left-0 hud-corner border-t-2 border-l-2" />
         <span className="text-slate-400 font-bold tracking-wider">PORTAL_INIT // SECURE</span>
         <span className="opacity-60">LOC // LUCKNOW, INDIA</span>
       </div>
 
       {/* Top-Right */}
-      <div className="absolute top-8 right-8 text-slate-500 font-mono text-[9px] flex flex-col items-end gap-1 pt-3 pr-3 pointer-events-none z-20 select-none">
+      <div className="hidden sm:flex absolute top-8 right-8 text-slate-500 font-mono text-[9px] flex-col items-end gap-1 pt-3 pr-3 pointer-events-none z-20 select-none">
         <div className="absolute top-0 right-0 hud-corner border-t-2 border-r-2" />
         <span className="text-purple-400 font-bold tracking-wider">NET_STATUS // STABLE</span>
         <span className="opacity-60">TUNNEL // SSL_ENCRYPTED</span>
       </div>
 
       {/* Bottom-Left */}
-      <div className="absolute bottom-8 left-8 text-slate-500 font-mono text-[9px] flex flex-col gap-1 pb-3 pl-3 pointer-events-none z-20 select-none">
+      <div className="hidden sm:flex absolute bottom-8 left-8 text-slate-500 font-mono text-[9px] flex-col gap-1 pb-3 pl-3 pointer-events-none z-20 select-none">
         <div className="absolute bottom-0 left-0 hud-corner border-b-2 border-l-2" />
         <span className="text-slate-400">SHREYASH TEKRIWAL</span>
         <span className="opacity-60">ROLE // SOFTWARE DEVELOPER</span>
       </div>
 
       {/* Bottom-Right */}
-      <div className="absolute bottom-8 right-8 text-slate-500 font-mono text-[9px] flex flex-col items-end gap-1 pb-3 pr-3 pointer-events-none z-20 select-none">
+      <div className="hidden sm:flex absolute bottom-8 right-8 text-slate-500 font-mono text-[9px] flex-col items-end gap-1 pb-3 pr-3 pointer-events-none z-20 select-none">
         <div className="absolute bottom-0 right-0 hud-corner border-b-2 border-r-2" />
         <span className="text-purple-400 tracking-wider">SYS_CORE // VITE + REACT</span>
         <span className="opacity-60">STATUS // DEPLOYMENT_READY</span>
@@ -250,7 +250,7 @@ const Preloader = ({ onComplete }) => {
         
         {/* Brand Logo & Cyber Tag */}
         <div className="flex flex-col items-center">
-          <div className="text-4xl sm:text-5xl font-extrabold tracking-[0.15em] text-white animate-glitch transition-all duration-300">
+          <div className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-[0.1em] sm:tracking-[0.15em] text-white animate-glitch transition-all duration-300 text-center">
             <span className="text-[#8245ec] font-bold">&lt;</span>
             <span>SHREYASH</span>
             <span className="text-[#8245ec] font-bold">/</span>
@@ -387,7 +387,7 @@ const Preloader = ({ onComplete }) => {
         </div>
 
         {/* Translucent Window Terminal Logger Panel */}
-        <div className="w-[340px] bg-slate-950/75 backdrop-blur-md border border-slate-800/80 rounded-lg shadow-2xl relative overflow-hidden">
+        <div className="w-[90vw] max-w-[340px] bg-slate-950/75 backdrop-blur-md border border-slate-800/80 rounded-lg shadow-2xl relative overflow-hidden">
           
           {/* Mac-style Window Top Bar Header */}
           <div className="h-6 bg-slate-900/60 border-b border-slate-800/50 flex items-center justify-between px-3 select-none">
