@@ -190,7 +190,7 @@ export const experiences = [
       school: "Shri Ramswaroop Memorial College of Engineering and Management, Lucknow",
       date: "Sept 2024 - July 2028",
       grade: "7.81 CGPA",
-      desc: "Currently pursuing my Bachelor of Technology in Computer Science & Engineering. My coursework covers core computer science subjects, including Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, and Modern Web Development. I am actively engaged in technical workshops, hackathons, and coding challenges to sharpen my software engineering skills. I enjoy collaborating on peer projects, designing user-centric web applications, and constantly updating my technical stack with emerging AI technologies.",
+      desc: "Currently pursuing my Bachelor of Technology in Computer Science & Engineering. My studies cover core computer science subjects, exploring various programming paradigms like Object-Oriented Programming (OOP) and Functional Programming, alongside Data Structures & Algorithms, Database Management Systems, Operating Systems, and Modern Web Development. I actively engage in hackathons and technical workshops to translate theoretical logic into practical, clean-code software solutions.",
       degree: "Bachelor of Technology - B.Tech (Computer Science and Engineering)",
     },
     {
@@ -199,7 +199,7 @@ export const experiences = [
       school: "Montfort Inter College, Lucknow",
       date: "Jun 2022 - July 2024",
       grade: "86%",
-      desc: "Successfully completed senior secondary education (Class XII) under the CBSE curriculum, specializing in Physics, Chemistry, and Mathematics (PCM) with Computer Science. Developed strong analytical reasoning and mathematical skills, and discovered my passion for programming during these years through practical lab projects, building a solid base in data structures, algorithms, and structural programming paradigms.",
+      desc: "Successfully completed senior secondary education (Class XII) under the CBSE curriculum, specializing in Physics, Chemistry, and Mathematics (PCM) with Computer Science. Developed strong analytical reasoning and discovered my passion for coding by building a solid base in fundamental programming paradigms like Procedural and Object-Oriented Programming, working with basic data structures, recursion, and mathematical algorithms.",
       degree: "CBSE(XII) - PCM with Computer Science",
     },
     {
@@ -208,7 +208,7 @@ export const experiences = [
       school: "Buddha Public School, Bahraich",
       date: "Apr 2010 - Mar 2022",
       grade: "86%",
-      desc: "Completed secondary school education (Class X) under the CBSE board, securing academic honors. Acquired a strong foundational understanding in mathematics, sciences, and logical analysis. Actively participated in school science exhibitions, math quizzes, and early computer classes, sparking my initial curiosity in technology and computing systems.",
+      desc: "Completed secondary school education (Class X) under the CBSE board, securing academic honors. Acquired a strong foundational understanding in mathematics, sciences, and logical analysis. Actively participated in school science exhibitions, math quizzes, and early computer classes, which sparked my initial interest in technology and computational logic.",
       degree: "CBSE(X), Science with Computer Applications",
     },
   ];
