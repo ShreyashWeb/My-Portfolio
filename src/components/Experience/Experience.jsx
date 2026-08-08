@@ -3,7 +3,7 @@ import { experiences } from '../../constants'
 
 const Experience = () => {
   return (
-    <section id='experience' className='py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[16vw] font-sans bg-skills-gradient clip-path-custom-2'>
+    <section id='experience' className='py-24 pb-24 px-4 sm:px-8 md:px-[7vw] lg:px-[16vw] font-sans bg-skills-gradient clip-path-custom-2'>
       {/* Section Title */}
       <div className='text-center mb-16'>
         <h2 className='text-4xl sm:text-4xl font-bold text-white'>EXPERIENCE</h2>
