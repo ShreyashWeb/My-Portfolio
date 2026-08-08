@@ -30,10 +30,10 @@ const Footer = () => {
     >
       {/* Upper Footer: Main Grid */}
       <div className='max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12 relative z-10'>
-        <div className='grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12'>
+        <div className='flex flex-col md:grid md:grid-cols-12 gap-8 md:gap-12'>
           
           {/* Col 1: About Brand */}
-          <div className='md:col-span-4 flex flex-col space-y-4'>
+          <div className='w-full md:col-span-4 flex flex-col space-y-4'>
             <div 
               onClick={handleScrollToTop}
               className='text-2xl font-bold cursor-pointer select-none w-fit'
@@ -69,7 +69,7 @@ const Footer = () => {
           </div>
 
           {/* Col 2: Navigation Links */}
-          <div className='md:col-span-3 col-span-6 flex flex-col space-y-4'>
+          <div className='w-full md:col-span-3 flex flex-col space-y-4'>
             <h4 className='text-white font-bold text-sm tracking-wider uppercase'>Navigation</h4>
             <ul className='space-y-2 text-sm'>
               {[
@@ -90,7 +90,7 @@ const Footer = () => {
           </div>
 
           {/* Col 3: Resources / Projects Links */}
-          <div className='md:col-span-2 col-span-6 flex flex-col space-y-4'>
+          <div className='w-full md:col-span-2 flex flex-col space-y-4'>
             <h4 className='text-white font-bold text-sm tracking-wider uppercase'>Quick Links</h4>
             <ul className='space-y-2 text-sm'>
               {[
@@ -111,7 +111,7 @@ const Footer = () => {
           </div>
 
           {/* Col 4: Contact/Quick Info */}
-          <div className='md:col-span-3 col-span-12 flex flex-col space-y-4'>
+          <div className='w-full md:col-span-3 flex flex-col space-y-4'>
             <h4 className='text-white font-bold text-sm tracking-wider uppercase'>Info</h4>
             <ul className='space-y-2 text-sm text-gray-400'>
               <li className='flex items-start space-x-3'>
