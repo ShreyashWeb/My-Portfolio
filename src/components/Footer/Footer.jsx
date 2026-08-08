@@ -33,7 +33,7 @@ const Footer = () => {
         <div className='grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12'>
           
           {/* Col 1: About Brand */}
-          <div className='md:col-span-5 flex flex-col space-y-4'>
+          <div className='md:col-span-4 flex flex-col space-y-4'>
             <div 
               onClick={handleScrollToTop}
               className='text-2xl font-bold cursor-pointer select-none w-fit'
@@ -91,7 +91,7 @@ const Footer = () => {
 
           {/* Col 3: Resources / Projects Links */}
           <div className='md:col-span-2 col-span-6 flex flex-col space-y-4'>
-            <h4 className='text-white font-bold text-sm tracking-wider uppercase'>Portfolio</h4>
+            <h4 className='text-white font-bold text-sm tracking-wider uppercase'>Quick Links</h4>
             <ul className='space-y-2 text-sm'>
               {[
                 { id: 'work', label: 'Projects' },
@@ -111,21 +111,21 @@ const Footer = () => {
           </div>
 
           {/* Col 4: Contact/Quick Info */}
-          <div className='md:col-span-2 flex flex-col space-y-4'>
+          <div className='md:col-span-3 col-span-12 flex flex-col space-y-4'>
             <h4 className='text-white font-bold text-sm tracking-wider uppercase'>Info</h4>
-            <ul className='space-y-3 text-xs text-gray-400'>
-              <li className='flex items-center space-x-2'>
-                <FaEnvelope className='text-purple-400' />
-                <a href='mailto:shreyashtekriwal24@gmail.com' className='hover:text-white transition-colors break-all'>
-                  shreyashtekriwa1586@gmail.com
+            <ul className='space-y-2 text-sm text-gray-400'>
+              <li className='flex items-start space-x-3'>
+                <FaEnvelope className='text-purple-400 shrink-0 mt-1' />
+                <a href='mailto:shreyashtekriwal1586@gmail.com' className='hover:text-white transition-colors whitespace-nowrap leading-normal'>
+                  shreyashtekriwal1586@gmail.com
                 </a>
               </li>
-              <li className='flex items-center space-x-2'>
-                <FaMapMarkerAlt className='text-purple-400' />
+              <li className='flex items-start space-x-3'>
+                <FaMapMarkerAlt className='text-purple-400 shrink-0 mt-1' />
                 <span>Lucknow, India</span>
               </li>
-              <li className='flex items-center space-x-2'>
-                <span className='w-2 h-2 rounded-full bg-green-500 animate-pulse'></span>
+              <li className='flex items-start space-x-3'>
+                <span className='w-2 h-2 rounded-full bg-green-500 animate-pulse shrink-0 mt-2'></span>
                 <span>Available for hire</span>
               </li>
             </ul>

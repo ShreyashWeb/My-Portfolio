@@ -23,16 +23,36 @@ const Contact = () => {
     if (!formData.name || !formData.email || !formData.message) return;
 
     setStatus('submitting');
-    // Simulate submission
-    setTimeout(() => {
-      setStatus('success');
-      setFormData({
-        name: '',
-        email: '',
-        subject: '',
-        message: ''
+
+    fetch("https://formsubmit.co/ajax/shreyashtekriwal1586@gmail.com", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json"
+      },
+      body: JSON.stringify({
+        name: formData.name,
+        email: formData.email,
+        subject: formData.subject || "Portfolio Contact Message",
+        message: formData.message
+      })
+    })
+      .then((res) => {
+        if (res.ok) {
+          setStatus('success');
+          setFormData({
+            name: '',
+            email: '',
+            subject: '',
+            message: ''
+          });
+        } else {
+          setStatus('error');
+        }
+      })
+      .catch(() => {
+        setStatus('error');
       });
-    }, 1200);
   };
 
   return (
@@ -64,8 +84,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className='text-xs text-gray-500 uppercase tracking-wider font-semibold'>Email</h4>
-                  <a href='mailto:shreyashtekriwal24@gmail.com' className='text-sm text-gray-300 hover:text-purple-400 transition-colors font-medium break-all'>
-                    shreyashtekriwal24@gmail.com
+                  <a href='mailto:shreyashtekriwal1586@gmail.com' className='text-sm text-gray-300 hover:text-purple-400 transition-colors font-medium break-all'>
+                    shreyashtekriwal1586@gmail.com
                   </a>
                 </div>
               </div>
@@ -176,6 +196,12 @@ const Contact = () => {
               >
                 {status === 'submitting' ? 'Sending...' : 'Send Message'}
               </button>
+
+              {status === 'error' && (
+                <p className='text-red-400 text-xs text-center font-semibold pt-2 animate-fadeIn'>
+                  Failed to send message. Please try again or email directly.
+                </p>
+              )}
             </form>
           )}
         </div>
