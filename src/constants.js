@@ -190,7 +190,7 @@ export const experiences = [
       school: "Shri Ramswaroop Memorial College of Engineering and Management, Lucknow",
       date: "Sept 2024 - July 2028",
       grade: "7.81 CGPA",
-      desc: "I am currently pursuing my Bachelor of Technology (B.Tech) in Computer Science and Engineering at Shri Ramswaroop Memorial College of Engineering and Management, Lucknow. I am learning core subjects such as Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems, Web Development, and Software Engineering. I am also actively participating in technical workshops and events, while building projects to improve my practical skills.",
+      desc: "Currently pursuing my Bachelor of Technology in Computer Science & Engineering. My studies focus on key fields including Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, and Web Development. I actively participate in coding hackathons, engage with technical workshops, and collaborate on building interactive projects to translate academic theories into practical software solutions.",
       degree: "Bachelor of Technology - B.Tech (Computer Science and Engineering)",
     },
     {
@@ -199,7 +199,7 @@ export const experiences = [
       school: "Montfort Inter College, Lucknow",
       date: "Jun 2022 - July 2024",
       grade: "86%",
-      desc: "I completed my Class 12 education from Montfort Inter College, Lucknow, where I studied Physics, Chemistry, and Mathematics (PCM) with Computer Science.",
+      desc: "Completed senior secondary school education with a focus on Physics, Chemistry, and Mathematics (PCM) alongside Computer Science. Discovered my enthusiasm for programming during these years through introductory coding assignments, developing logical reasoning and software fundamentals in standard programming paradigms.",
       degree: "CBSE(XII) - PCM with Computer Science",
     },
     {
@@ -208,7 +208,7 @@ export const experiences = [
       school: "Buddha Public School, Bahraich",
       date: "Apr 2010 - Mar 2022",
       grade: "86%",
-      desc: "I completed my Class 10 education from Buddha Public School, Bahraich, under the CBSE curriculum, where I developed a strong academic foundation in core subjects along with Computer Applications.",
+      desc: "Completed secondary education under the CBSE board, establishing a strong foundation in science, mathematics, and analytical reasoning. Actively took part in computer applications coursework, igniting my early interest in technology and computational logic.",
       degree: "CBSE(X), Science with Computer Applications",
     },
   ];

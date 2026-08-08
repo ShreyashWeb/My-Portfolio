@@ -38,4 +38,12 @@ html{
             clip-path: polygon(0 0, 100% 0, 100% 98%, 25% 96%, 0 100%);
         }
     }
+    .clip-path-custom-3 {
+        clip-path: polygon(0 0, 100% 0, 100% 99.2%, 25% 98.5%, 0 100%);
+    }    
+    @media (min-width: 768px) {
+        .clip-path-custom-3 {
+            clip-path: polygon(0 0, 100% 0, 100% 98%, 75% 96%, 0 100%);
+        }
+    }
 }   
