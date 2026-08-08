@@ -48,7 +48,7 @@ const About = () => {
             </div>
             <div className="bg-[#11132e]/50 border border-slate-700/40 rounded-2xl p-4 text-center md:text-left hover:border-pink-500/40 hover:shadow-[0_0_15px_rgba(236,72,153,0.15)] transition-all duration-300">
               <div className="text-3xl font-extrabold text-pink-500">3+</div>
-              <div className="text-xs text-gray-400 mt-1 uppercase tracking-wider font-semibold">Hackathons Joined</div>
+              <div className="text-xs text-gray-400 mt-1 uppercase tracking-wider font-semibold">Hackathons Participated</div>
             </div>
           </div>
 
