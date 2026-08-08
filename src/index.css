@@ -8,6 +8,11 @@
     font-family: "Outfit", "Poppins", sans-serif;
 }
 
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
 html{
     scroll-behavior: smooth;
 }

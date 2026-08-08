@@ -56,7 +56,7 @@ const App = () => {
       {isLoading ? (
         <Preloader onComplete={() => setIsLoading(false)} />
       ) : (
-        <div className="min-h-screen bg-[#050824] text-slate-100 animate-fadeIn relative overflow-x-hidden">
+        <div className="min-h-screen bg-[#050824] text-slate-100 animate-fadeIn relative">
           {/* Interactive Particle Background */}
           <BackgroundParticles />
 
