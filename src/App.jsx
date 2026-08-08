@@ -75,7 +75,7 @@ const App = () => {
             </div>
           </header>
 
-          <section id="about" className="relative min-h-[calc(100vh-4rem)] flex items-center bg-transparent z-10 py-12 md:py-0">
+          <section id="about" className="relative min-h-[calc(100vh-4rem)] flex items-center bg-transparent z-20 py-12 md:py-0">
 
             <BlurBlob position={{ top: "35%", left: "20%" }} size={{ width: "30%", height: "40%" }}></BlurBlob>
 
