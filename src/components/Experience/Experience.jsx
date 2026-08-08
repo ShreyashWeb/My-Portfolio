@@ -28,7 +28,7 @@ const Experience = () => {
 
             {/* Experience Card */}
             <div className={`w-full sm:w-[45%] pl-16 ${index % 2 === 0 ? 'sm:pl-8 sm:pr-0' : 'sm:pr-8 sm:pl-0'} transform transition-transform duration-300 hover:scale-105`}>
-              <div className='bg-[#0F112A]/85 backdrop-blur-md p-6 rounded-2xl border border-[#2a2b5c]/60 shadow-[0_0_20px_1px_rgba(130,69,236,0.15)] hover:border-[#8245ec]/40 transition-all duration-300'>
+              <div className='bg-[#0F112A]/85 backdrop-blur-md p-6 rounded-2xl border border-[#2a2b5c]/60 shadow-[0_0_20px_1px_rgba(130,69,236,0.15)] hover:border-[#8245ec]/50 hover:shadow-[0_0_25px_rgba(130,69,236,0.35)] transition-all duration-300'>
                 {/* Flex container for company logo, role, and details */}
                 <div className='flex items-center space-x-4 mb-4'>
                   {/* Company Logo Box */}

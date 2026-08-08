@@ -16,7 +16,7 @@ const Skills = () => {
       {/* Skills Categories */}
       <div className='grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-6xl mx-auto py-10'>
         {SkillsInfo.map((category) => (
-          <div key={category.title} className='bg-[#0F112A]/85 backdrop-blur-md px-6 sm:px-10 py-8 sm:py-6 rounded-2xl border border-[#2a2b5c]/60 shadow-[0_0_20px_1px_rgba(130,69,236,0.15)] hover:border-[#8245ec]/40 transition-all duration-300'>
+          <div key={category.title} className='bg-[#0F112A]/85 backdrop-blur-md px-6 sm:px-10 py-8 sm:py-6 rounded-2xl border border-[#2a2b5c]/60 shadow-[0_0_20px_1px_rgba(130,69,236,0.15)] hover:border-[#8245ec]/50 hover:shadow-[0_0_25px_rgba(130,69,236,0.35)] transition-all duration-300'>
             <h3 className='text-2xl sm:text-3xl font-semibold text-slate-200 mb-6 text-center'>
               {category.title}
             </h3>
