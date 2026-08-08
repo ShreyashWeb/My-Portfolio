@@ -199,7 +199,7 @@ export const experiences = [
       school: "Montfort Inter College, Lucknow",
       date: "Jun 2022 - July 2024",
       grade: "86%",
-      desc: "Successfully completed senior secondary education (Class XII) under the CBSE curriculum, specializing in Physics, Chemistry, and Mathematics (PCM) with Computer Science. Developed strong analytical reasoning and discovered my passion for coding by building a solid base in fundamental programming paradigms like Procedural and Object-Oriented Programming, working with basic data structures, recursion, and mathematical algorithms.",
+      desc: "Completed senior secondary education (Class XII) under the CBSE curriculum, specializing in Physics, Chemistry, and Mathematics (PCM) with Computer Science. Developed strong analytical reasoning and discovered my passion for coding by building a solid base in fundamental programming paradigms like Procedural and Object-Oriented Programming, working with basic data structures, recursion, and mathematical algorithms.",
       degree: "CBSE(XII) - PCM with Computer Science",
     },
     {
