@@ -42,15 +42,8 @@ import BPSLogo from './assets/education_logo/BPS logo.png';
 import MontfortLogo from './assets/education_logo/MONTFORT logo.jpg';
 
 // Project Section Logo's
-import githubdetLogo from './assets/work_logo/github_det.png';
-import csprepLogo from './assets/work_logo/cs_prep.png';
-import movierecLogo from './assets/work_logo/movie_rec.png';
-import taskremLogo from './assets/work_logo/task_rem.png';
-import npmLogo from './assets/work_logo/npm.png';
-import webverLogo from './assets/work_logo/web_dig.png';
-import cmLogo from './assets/work_logo/cm.png';
-import imagesearchLogo from './assets/work_logo/image_search.png';
-import removebgLogo from './assets/work_logo/remove_bg.png';
+import axiomLogo from './assets/work_logo/Axiom.png';
+
 
 
 export const SkillsInfo = [
@@ -216,13 +209,13 @@ export const experiences = [
   export const projects = [
     {
       id: 0,
-      title: "GitHub Profile Detective",
+      title: "Axiom",
       description:
-        "A powerful and user-friendly React.js application designed to uncover and showcase detailed GitHub profile information. Simply enter a GitHub username, and the app fetches comprehensive data, including profile stats, repositories, followers, and contributions. The intuitive interface ensures a seamless experience, making it a must-visit tool for developers and recruiters.",
-      image: githubdetLogo,
-      tags: ["HTML", "CSS", "JavaScript", "React JS", "API"],
-      github: "https://github.com/codingmastr/GitHub-Profile-Search-App-Using-React-JS",
-      webapp: "https://githubprofiledetective.netlify.app/",
+        "A professional-grade AI Fairness & Bias Analysis engine designed to inspect training datasets (CSV/Excel) and corporate documents (PDF/DOCX/TXT) for algorithmic bias, proxy discrimination, and representation disparities. It bridges the gap between complex mathematical fairness frameworks and actionable software engineering governance, integrated with a context-aware Gemini AI chatbot for conversational explanations and mitigation strategies.",
+      image: axiomLogo,
+      tags: ["React JS", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "HTML", "CSS", "JavaScript"],  
+      github: "https://github.com/ShreyashWeb/Axiom",
+      webapp: "https://axiom-35z0.onrender.com",
     },
     {
       id: 1,
