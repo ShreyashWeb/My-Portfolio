@@ -41,8 +41,15 @@ import SrmcemLogo from './assets/education_logo/Srmcem logo.png';
 import BPSLogo from './assets/education_logo/BPS logo.png';
 import MontfortLogo from './assets/education_logo/MONTFORT logo.jpg';
 
-// Project Section Logo's
 import axiomLogo from './assets/work_logo/Axiom.png';
+import csprepLogo from './assets/work_logo/cs_prep.png';
+import movierecLogo from './assets/work_logo/movie_rec.png';
+import taskremLogo from './assets/work_logo/task_rem.png';
+import npmLogo from './assets/work_logo/npm.png';
+import webverLogo from './assets/work_logo/web_dig.png';
+import cmLogo from './assets/work_logo/cm.png';
+import imagesearchLogo from './assets/work_logo/image_search.png';
+import removebgLogo from './assets/work_logo/remove_bg.png';
 
 
 
