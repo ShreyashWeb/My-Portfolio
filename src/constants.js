@@ -46,7 +46,7 @@ import axiomLogo from './assets/work_logo/Axiom.png';
 import csprepLogo from './assets/work_logo/cs_prep.png';
 import movierecLogo from './assets/work_logo/movie_rec.png';
 import taskremLogo from './assets/work_logo/task_rem.png';
-import npmLogo from './assets/work_logo/npm.png';
+import portfolioLogo from './assets/work_logo/Portfolio.png';
 import webverLogo from './assets/work_logo/web_dig.png';
 import cmLogo from './assets/work_logo/cm.png';
 import imagesearchLogo from './assets/work_logo/image_search.png';
@@ -247,13 +247,13 @@ export const experiences = [
     },
     {
       id: 3,
-      title: "Email Validator NPM Package",
+      title: "My Portfolio",
       description:
-        "An efficient and customizable NPM package for validating email addresses. Built using React.js and Node.js, it provides robust validation features to help developers ensure that email inputs meet required formats and standards.",
-      image: npmLogo,
-      tags: ["React JS", "Node.js", "NPM", "Validation"],
-      github: "https://github.com/codingmastr/cmtk-email-validator",
-      webapp: "https://www.npmjs.com/package/cmtk-email-validator",
+        "My personal portfolio website designed to showcase my developer journey, skills, and projects. Built with React.js, Vite, and Tailwind CSS, it features interactive 3D tilt effects, dynamic typing animations, and a fully responsive interface optimized for speed.",
+      image: portfolioLogo,
+      tags: ["React JS", "Tailwind CSS", "HTML", "CSS", "JavaScript"],
+      github: "https://github.com/ShreyashWeb/My-Portfolio",
+      webapp: "https://shreyash-portfolio-ku3s.onrender.com",
     },
     {
       id: 4,
