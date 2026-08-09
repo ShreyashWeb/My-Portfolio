@@ -47,8 +47,6 @@ import csprepLogo from './assets/work_logo/cs_prep.png';
 import movierecLogo from './assets/work_logo/movie_rec.png';
 import taskremLogo from './assets/work_logo/task_rem.png';
 import portfolioLogo from './assets/work_logo/Portfolio.png';
-import webverLogo from './assets/work_logo/web_dig.png';
-import cmLogo from './assets/work_logo/cm.png';
 import imagesearchLogo from './assets/work_logo/image_search.png';
 import imagebgLogo from './assets/work_logo/Image Bg Remover.png';
 
@@ -267,26 +265,6 @@ export const experiences = [
     },
     {
       id: 5,
-      title: "Webverse Digital",
-      description:
-        "The official website for Webverse Digital, a creative digital marketing agency. Built using HTML, CSS, and JavaScript, it features visually appealing animations and a clean design to showcase the agency's services.",
-      image: webverLogo,
-      tags: ["HTML", "CSS", "JavaScript", "Framer Motion"],
-      github: "https://github.com/codingmastr/Webverse-Digital",
-      webapp: "https://webversedigital.com/",
-    },
-    {
-      id: 6,
-      title: "Coding Master",
-      description:
-        "An ed-tech platform where users can access tech and coding-related blogs, notes, interview questions, e-books, and premium content with payment integration. Built with full-stack technologies for a seamless learning experience.",
-      image: cmLogo,
-      tags: ["React JS", "Node.js", "MongoDB", "Express", "Payment Integration"],
-      github: "https://codingmasterweb.in/",
-      webapp: "https://codingmasterweb.in/",
-    },
-    {
-      id: 7,
       title: "Image Search App",
       description:
         "A React.js-based image search application that allows users to search and download high-quality images from the web. Built using external APIs to ensure a vast library of results for various queries.",
@@ -296,7 +274,7 @@ export const experiences = [
       webapp: "https://imagsearch.netlify.app/",
     },
     {
-      id: 8,
+      id: 6,
       title: "Image Background Remover",
       description:
         "A premium, privacy-first web application that removes image backgrounds 100% locally in the browser using WebAssembly (WASM) and ONNX Runtime Web. Features a Pro Design Canvas for real-time subject transformation, customizable backgrounds (solids, gradients, and uploads), custom drop shadows, outlines, and an interactive before/after comparison slider.",
