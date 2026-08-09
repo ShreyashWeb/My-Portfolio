@@ -43,7 +43,7 @@ import MontfortLogo from './assets/education_logo/MONTFORT logo.jpg';
 
 // Project Section Logo's
 import axiomLogo from './assets/work_logo/Axiom.png';
-import csprepLogo from './assets/work_logo/cs_prep.png';
+import mywoodslogo from './assets/work_logo/My Woods.png';
 import movierecLogo from './assets/work_logo/movie_rec.png';
 import taskremLogo from './assets/work_logo/task_rem.png';
 import portfolioLogo from './assets/work_logo/Portfolio.png';
@@ -225,13 +225,13 @@ export const experiences = [
     },
     {
       id: 1,
-      title: "CS Prep",
+      title: "MyWoods",
       description:
-        "A full-stack quiz-based platform designed for GATE/UGC NET students to practice previous year questions and create customized tests. The platform offers comprehensive profile stats and detailed results, helping students track and improve their preparation journey effectively.",
-      image: csprepLogo,
-      tags: ["React JS", "Node.js", "MongoDB", "Express", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/CSPre",
-      webapp: "https://csprep.netlify.app/",
+        "A full-stack e-commerce style platform for browsing and inquiring about premium woods & timber for furniture, carpentry, and construction. Key features include a public catalog of wood species with pricing, origin & density details, an inquiry/contact form for bulk lumber requirements, secure JWT-based admin authentication, and a protected CMS dashboard to add, edit & delete wood listings.",
+      image: mywoodslogo,
+      tags: [ "React JS","Node.js","Express.js","MongoDB", "Mongoose", "JWT Authentication"],
+      github: "https://github.com/ShreyashWeb/MERN_PROJEC",
+      webapp: "https://frontend-765u.onrender.com",
     },
     {
       id: 2,
