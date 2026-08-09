@@ -220,7 +220,7 @@ export const experiences = [
         "A professional-grade AI Fairness & Bias Analysis engine designed to inspect training datasets (CSV/Excel) and corporate documents (PDF/DOCX/TXT) for algorithmic bias, proxy discrimination, and representation disparities. It bridges the gap between complex mathematical fairness frameworks and actionable software engineering governance, integrated with a context-aware Gemini AI chatbot for conversational explanations and mitigation strategies.",
       image: axiomLogo,
       tags: ["React JS", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "HTML", "CSS", "JavaScript"],  
-      github: "https://github.com/ShreyashWeb/Axiom",
+      github: "https://github.com/ShreyashWeb/Axio",
       webapp: "https://axiom-35z0.onrender.com",
     },
     {
@@ -230,7 +230,7 @@ export const experiences = [
         "A full-stack quiz-based platform designed for GATE/UGC NET students to practice previous year questions and create customized tests. The platform offers comprehensive profile stats and detailed results, helping students track and improve their preparation journey effectively.",
       image: csprepLogo,
       tags: ["React JS", "Node.js", "MongoDB", "Express", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/CSPrep",
+      github: "https://github.com/codingmastr/CSPre",
       webapp: "https://csprep.netlify.app/",
     },
     {
@@ -240,7 +240,7 @@ export const experiences = [
         "A React-based web application that provides movie recommendations based on different criteria, such as genres, user preferences, and popular trends. The intuitive design and smooth experience make it a go-to app for movie enthusiasts.",
       image: movierecLogo,
       tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/Movie-Recommendation-App",
+      github: "https://github.com/codingmastr/Movie-Recommendation-Ap",
       webapp: "https://movie-recommendation-app-jet.vercel.app/",
     },
     {
@@ -250,7 +250,7 @@ export const experiences = [
         "My personal portfolio website designed to showcase my developer journey, skills, and projects. Built with React.js, Vite, and Tailwind CSS, it features interactive 3D tilt effects, dynamic typing animations, and a fully responsive interface optimized for speed.",
       image: portfolioLogo,
       tags: ["React JS", "Tailwind CSS", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/ShreyashWeb/My-Portfolio",
+      github: "https://github.com/ShreyashWeb/My-Portfoli",
       webapp: "https://shreyash-portfolio-ku3s.onrender.com",
     },
     {
@@ -260,7 +260,7 @@ export const experiences = [
         "A productivity-boosting Chrome extension designed to help users manage and remember their daily tasks. Built using JavaScript, it offers a simple interface with reminders and task notifications to keep users on track.",
       image: taskremLogo,
       tags: ["JavaScript", "Chrome Extension", "HTML", "CSS"],
-      github: "https://github.com/codingmastr/Task-Reminder-Tool",
+      github: "https://github.com/codingmastr/Task-Reminder-Too",
       webapp: "chrome://extensions/?id=kngheeibjnnidhfoomkpnbeghackheci",
     },
     {
@@ -270,7 +270,7 @@ export const experiences = [
         "A React.js-based image search application that allows users to search and download high-quality images from the web. Built using external APIs to ensure a vast library of results for various queries.",
       image: imagesearchLogo,
       tags: ["React JS", "API", "Search Feature", "CSS", "Javascript"],
-      github: "https://github.com/codingmastr/Image-Search-App",
+      github: "https://github.com/codingmastr/Image-Search-Ap",
       webapp: "https://imagsearch.netlify.app/",
     },
     {
@@ -280,7 +280,7 @@ export const experiences = [
         "A premium, privacy-first web application that removes image backgrounds 100% locally in the browser using WebAssembly (WASM) and ONNX Runtime Web. Features a Pro Design Canvas for real-time subject transformation, customizable backgrounds (solids, gradients, and uploads), custom drop shadows, outlines, and an interactive before/after comparison slider.",
       image: imagebgLogo,
       tags: ["React JS", "Vite", "WebAssembly", "ONNX Runtime", "CSS", "JavaScript"],
-      github: "https://github.com/ShreyashWeb/Image-Background-Remover",
+      github: "https://github.com/ShreyashWeb/Image-Background-Remove",
       webapp: "https://image-background-remover-theta-drab.vercel.app/",
     },
   ];  
