@@ -43,6 +43,7 @@ import MontfortLogo from './assets/education_logo/MONTFORT logo.jpg';
 
 // Project Section Logo's
 import axiomLogo from './assets/work_logo/Axiom.png';
+import interncheckLogo from './assets/work_logo/Intern Check.png';
 import mywoodslogo from './assets/work_logo/My Woods.png';
 import movierecLogo from './assets/work_logo/movie_rec.png';
 import taskremLogo from './assets/work_logo/task_rem.png';
@@ -223,8 +224,18 @@ export const experiences = [
       github: "https://github.com/ShreyashWeb/Axio",
       webapp: "https://axiom-35z0.onrender.com",
     },
-    {
+     {
       id: 1,
+      title: "InternCheck",
+      description:
+        "A security-focused platform that helps students verify internship listings to avoid recruitment scams. Features a custom rules engine for tiered red flag detection, a companion Chrome extension for smart job board scanning, live WHOIS domain-age analysis, normalized community reports, and a client-side PDF resume skill-match analyzer.",
+      image: interncheckLogo,
+      tags: ["Vite", "Vanilla JS", "Node.js", "ExpressJS", "PostgreSQL", "Chrome Extension"],
+      github: "https://github.com/ShreyashWeb/Intern-Check",
+      webapp: "https://intern-check-six.vercel.app/",
+    },
+    {
+      id: 2,
       title: "MyWoods",
       description:
         "A full-stack e-commerce style platform for browsing and inquiring about premium woods & timber for furniture, carpentry, and construction. Key features include a public catalog of wood species with pricing, origin & density details, an inquiry/contact form for bulk lumber requirements, secure JWT-based admin authentication, and a protected CMS dashboard to add, edit & delete wood listings.",
@@ -234,7 +245,7 @@ export const experiences = [
       webapp: "https://frontend-765u.onrender.com",
     },
     {
-      id: 2,
+      id: 3,
       title: "Movie Recommendation App",
       description:
         "A React-based web application that provides movie recommendations based on different criteria, such as genres, user preferences, and popular trends. The intuitive design and smooth experience make it a go-to app for movie enthusiasts.",
@@ -244,7 +255,7 @@ export const experiences = [
       webapp: "https://movie-recommendation-app-jet.vercel.app/",
     },
     {
-      id: 3,
+      id: 4,
       title: "My Portfolio",
       description:
         "My personal portfolio website designed to showcase my developer journey, skills, and projects. Built with React.js, Vite, and Tailwind CSS, it features interactive 3D tilt effects, dynamic typing animations, and a fully responsive interface optimized for speed.",
@@ -254,7 +265,7 @@ export const experiences = [
       webapp: "https://shreyash-portfolio-ku3s.onrender.com",
     },
     {
-      id: 4,
+      id: 5,
       title: "Task Reminder Chrome Extension Tool",
       description:
         "A productivity-boosting Chrome extension designed to help users manage and remember their daily tasks. Built using JavaScript, it offers a simple interface with reminders and task notifications to keep users on track.",
@@ -264,7 +275,7 @@ export const experiences = [
       webapp: "chrome://extensions/?id=kngheeibjnnidhfoomkpnbeghackheci",
     },
     {
-      id: 5,
+      id: 6,
       title: "Image Search App",
       description:
         "A React.js-based image search application that allows users to search and download high-quality images from the web. Built using external APIs to ensure a vast library of results for various queries.",
@@ -274,7 +285,7 @@ export const experiences = [
       webapp: "https://imagsearch.netlify.app/",
     },
     {
-      id: 6,
+      id: 7,
       title: "Image Background Remover",
       description:
         "A premium, privacy-first web application that removes image backgrounds 100% locally in the browser using WebAssembly (WASM) and ONNX Runtime Web. Features a Pro Design Canvas for real-time subject transformation, customizable backgrounds (solids, gradients, and uploads), custom drop shadows, outlines, and an interactive before/after comparison slider.",
